@@ -36,13 +36,15 @@ The goal of Origami Studio is to establish a unified design pipeline that connec
 
 The project also explores accessible and lightweight design tools that lower the barrier to origami-based robotic prototyping.
 
-## Current Progress
+## Overview
 
-- **Facet Detection**: Automatically decomposes arbitrary 2D crease patterns into valid rigid-folding facets.
-- **BFS Folding**: Real-time 3D folding simulation using a Breadth-First Search (BFS) kinematic solver.
-- **Collision Detection**: Real-time detection of facet intersections and crease interferences during the folding process.
-- **Component Library**: Built-in classic origami patterns (e.g., Miura-ori, Waterbomb) and support for custom parametric components.
-- **Cross-platform Interaction**：Optimized the interface for tablet devices,including Apple Pencil support,gesture-based selection,and lightweight touch interactions.
+Origami Studio is a web-based platform for crease-pattern design, rigid-folding simulation, and origami-inspired robotic design.
+
+The project explores how geometric morphology can serve as a computational resource for robotic design and embodied intelligence.
+
+Current capabilities include facet decomposition, rigid-folding simulation, collision detection, and tablet-optimized interaction.
+
+The long-term goal is to establish an integrated pipeline connecting origami design, geometric simulation, and robotic deployment.
 
 ## Research Challenges
 
@@ -62,13 +64,9 @@ How can folding trajectories be converted into deployable robotic actuation para
 
 ## Research Interests
 
-Human-Robot Interaction
-
-Origami Robotics
-
-Morphological Intelligence
-
-Embodied Intelligence
-
-Humanoid Robotics
+- Origami Robotics
+- Morphological Intelligence
+- Embodied Intelligence
+- Humanoid Robotics
+- Human-Robot Interaction
 
