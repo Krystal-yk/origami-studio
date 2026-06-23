@@ -6,9 +6,19 @@ Towards an Origami-to-Robot Design Pipeline
 
 https://origamistudiorobo.netlify.app
 
-## esearch Summary
+## Gallery
 
-PDF Download
+### Origami Studio Interface
+
+![UI](ui.png)
+
+### Closed-loop Folding Challenge
+
+![Loop Closure](loop-closure.jpg)
+
+## Research Summary
+
+[Research Summary PDF](research-summary.pdf)
 
 ## Motivation
 
