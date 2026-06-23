@@ -1,6 +1,15 @@
  # Origami Studio: Research Summary
 
 Towards an Origami-to-Robot Design Pipeline
+
+## Live Demo
+
+https://origamistudiorobo.netlify.app
+
+## Research Summary
+
+PDF Download
+
 ## Motivation
 
 Rigid origami structures are fundamentally defined by crease patterns rather than traditional mechanical assemblies.
@@ -51,5 +60,5 @@ Morphological Intelligence
 
 Embodied Intelligence
 
-Humanid
+Humanoid Robotics
 
