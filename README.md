@@ -6,7 +6,7 @@ Towards an Origami-to-Robot Design Pipeline
 
 https://origamistudiorobo.netlify.app
 
-## Research Summary
+## esearch Summary
 
 PDF Download
 
