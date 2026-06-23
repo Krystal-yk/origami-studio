@@ -1,4 +1,4 @@
-# Origami Studio: Research Summary
+ # Origami Studio: Research Summary
 
 Towards an Origami-to-Robot Design Pipeline
 ## Motivation
@@ -23,7 +23,7 @@ The project also explores accessible and lightweight design tools that lower the
 - **BFS Folding**: Real-time 3D folding simulation using a Breadth-First Search (BFS) kinematic solver.
 - **Collision Detection**: Real-time detection of facet intersections and crease interferences during the folding process.
 - **Component Library**: Built-in classic origami patterns (e.g., Miura-ori, Waterbomb) and support for custom parametric components.
-- Cross-platform Interaction：Optimized the interface for tablet devices,including Apple Pencil support,gesture-based selection,and lightweight touch interactions.
+- **Cross-platform Interaction**：Optimized the interface for tablet devices,including Apple Pencil support,gesture-based selection,and lightweight touch interactions.
 
 ## Research Challenges
 
@@ -51,8 +51,5 @@ Morphological Intelligence
 
 Embodied Intelligence
 
-Computational Origami
+Humanid
 
-Robot Design Automation
-
-Topology-aware Geometric Modeling
