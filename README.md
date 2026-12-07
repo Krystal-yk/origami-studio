@@ -2,7 +2,7 @@
 
 ### Exploring Geometric Morphology for Embodied Intelligence
 
-**A lightweight origami-to-robot design pipeline**
+**Towards an Origami-to-Robot Design Pipeline**
 
 ## Live Demo
 
@@ -16,23 +16,21 @@ This project explores a central question in embodied intelligence:
 
 > **How can a robot's geometry and physical structure contribute to its behavior, and can geometric constraints reduce the burden on control?**
 
-Origami structures are defined by their crease patterns and folding geometry. This makes them a useful platform for studying how morphology can shape motion. I am interested in whether geometric constraints can encode useful movement, help a robot adapt to confined environments, and reduce the amount of active control required.
+Origami structures are defined by their crease patterns and folding geometry. This makes them a useful platform for studying how morphology can shape motion. I am interested in whether geometric constraints can encode useful movement, help robots adapt to confined environments, and reduce the amount of active control required.
 
 The current platform focuses on computational design and simulation. Physical actuation and robotic deployment are future research directions.
 
 ## Resch Structures with Different Unit Counts
 
-The images below show Resch structures with 2, 6, 8, 12, and 20 units.
-
 <table>
   <tr>
-    <td align="center"><strong>2 units</strong><br><img src="./2-unit-resch.png" width="240" alt="Resch structure with 2 units"></td>
-    <td align="center"><strong>6 units</strong><br><img src="./6-unit-resch.png" width="240" alt="Resch structure with 6 units"></td>
-    <td align="center"><strong>8 units</strong><br><img src="./8-unit-resch.png" width="240" alt="Resch structure with 8 units"></td>
+    <td align="center"><strong>2 units</strong><br><img src="./2unit%20resch.png" width="240" alt="Resch structure with 2 units"></td>
+    <td align="center"><strong>6 units</strong><br><img src="./6unit%20resch.png" width="240" alt="Resch structure with 6 units"></td>
+    <td align="center"><strong>8 units</strong><br><img src="./8unit%20resch.png" width="240" alt="Resch structure with 8 units"></td>
   </tr>
   <tr>
-    <td align="center"><strong>12 units</strong><br><img src="./12-unit-resch.png" width="240" alt="Resch structure with 12 units"></td>
-    <td align="center"><strong>20 units</strong><br><img src="./20-unit-resch.png" width="240" alt="Resch structure with 20 units"></td>
+    <td align="center"><strong>12 units</strong><br><img src="./12unit%20resch.png" width="240" alt="Resch structure with 12 units"></td>
+    <td align="center"><strong>20 units</strong><br><img src="./20unit%20resch.png" width="240" alt="Resch structure with 20 units"></td>
     <td></td>
   </tr>
 </table>
@@ -41,23 +39,23 @@ The images below show Resch structures with 2, 6, 8, 12, and 20 units.
 
 ### Demonstration of Resch Structures with Varying Numbers of Units
 
-<!-- Insert the GitHub-generated video embed here. -->
+[Watch the demonstration](./Demonstration%20of%20Resch%20Structures%20with%20Varying%20Numbers%20of%20Units.mov)
 
 ### Interactive Design of an Alternative Origami Structure
 
-<!-- Insert the GitHub-generated video embed here. -->
+[Watch the demonstration](./Interactive%20Design%20of%20an%20Alternative%20Origami%20Structure.mov)
 
 ## Research Motivation
 
-A robot's body is more than a structure that carries its actuators. Its geometry and mechanical constraints can shape what movements are possible and how much computation is needed to produce them.
+A robot's body is more than a structure that carries its actuators. Its geometry and mechanical constraints can shape which movements are possible and how much computation is needed to produce them.
 
-Origami-inspired structures provide a way to explore this relationship between morphology, motion, and control. The long-term goal is to investigate how geometry can support robotic systems designed for tasks such as movement through confined spaces.
+Origami-inspired structures provide a way to explore the relationship between morphology, motion, and control. The long-term goal is to investigate how geometry can support robotic systems designed for tasks such as movement through confined spaces.
 
 ## Research Questions
 
 - **Morphology and control:** Can geometric constraints encode useful motion or reduce control complexity?
 - **Closed-loop rigid folding:** How can multi-unit structures satisfy closure constraints while preserving panel rigidity?
-- **Design for robotic behavior:** How do changes in unit count and geometry affect motion, clearance, and potential task performance?
+- **Design for robotic behavior:** How do unit count and geometry affect motion, clearance, and potential task performance?
 - **Origami-to-robot deployment:** How can simulated folding trajectories be translated into actuator parameters for physical testing?
 
 ## Current Capabilities
