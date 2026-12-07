@@ -1,0 +1,18 @@
+export {
+  FOLD_F_MIN,
+  FOLD_F_MAX,
+  clampFoldFractionSingularity,
+  foldDistanceJacobian,
+  vertexDistance3D,
+  vertexDistance3DRaw,
+  solveFoldFractionForVertexDistance,
+  solveGlobalFoldForLinearActuators,
+  solveGlobalFoldWithConstraints,
+  applyGlobalFoldSolution,
+  buildGlobalConstraintResiduals,
+  foldTo3DConstrained,
+  computeLinearTransmissionMetrics,
+  type LinearTransmissionMetrics,
+  type GlobalFoldSolution,
+  type GlobalFoldVariables,
+} from './constraintSolver';

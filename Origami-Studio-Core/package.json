@@ -1,0 +1,19 @@
+{
+  "name": "origami-studio-core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "@types/three": "^0.160.0",
+    "typescript": "~5.9.2",
+    "vitest": "^5.0.0"
+  }
+}
