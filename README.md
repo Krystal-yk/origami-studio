@@ -47,42 +47,35 @@ The current platform focuses on computational design and simulation. Physical ac
 
 ## Research Motivation
 
-A robot's body is more than a structure that carries its actuators. Its geometry and mechanical constraints can shape which movements are possible and how much computation is needed to produce them.
+A robot's body is more than a passive frame that carries actuators. Its geometry and mechanical constraints shape which motions are kinematically feasible and how much computation is required to generate them.
 
-Origami-inspired structures provide a way to explore the relationship between morphology, motion, and control. The long-term goal is to investigate how geometry can support robotic systems designed for tasks such as movement through confined spaces.
+Origami-inspired structures offer a compact testbed for studying how morphology governs motion and control. The long-term goal is to understand how geometric constraints can support robotic systems operating in confined spaces where compactness, deployability, and structural compliance matter.
 
 ## Research Questions
 
-- **Morphology and control:** Can geometric constraints encode useful motion or reduce control complexity?
-- **Closed-loop rigid folding:** How can multi-unit structures satisfy closure constraints while preserving panel rigidity?
-- **Design for robotic behavior:** How do unit count and geometry affect motion, clearance, and potential task performance?
-- **Origami-to-robot deployment:** How can simulated folding trajectories be translated into actuator parameters for physical testing?
+- **Morphology and control:** How can geometric constraints encode useful motion and reduce active control complexity?
+- **Closed-loop rigid folding:** How can multi-unit origami assemblies satisfy loop-closure constraints while keeping facets rigid and avoiding self-collision?
+- **Geometry and task performance:** How do unit count, crease geometry, and folding state affect reachable workspace, clearance, and deployability?
+- **Simulation-to-hardware transfer:** How can simulated folding trajectories be mapped into physical actuation parameters and self-locking mechanisms for hardware prototypes?
 
 ## Current Capabilities
 
-- 2D crease-pattern design
-- Facet decomposition
-- Rigid-folding simulation
-- Collision detection
-- Exploration of Resch structures with multiple unit counts
-- Tablet-oriented interaction
+- Parametric 2D crease-pattern construction and facet decomposition
+- Rigid-folding simulation with loop-closure enforcement and collision checks
+- Multi-unit Resch origami exploration across different unit counts
+- Interactive web and tablet-oriented inspection workflow
 
 ## Future Directions
 
-- Improve closed-loop solving for larger and more complex folding structures.
-- Compare geometries using task-relevant measures such as motion range and clearance.
-- Connect folding trajectories to actuator parameters.
-- Evaluate origami-inspired structures in physical robotic prototypes.
+- Scale closed-loop rigid-folding solvers to larger and more complex multi-unit assemblies
+- Benchmark candidate geometries using task metrics such as motion range, clearance, and folding efficiency
+- Translate simulated kinematics into actuation trajectories and mechanical constraints for physical prototypes
+- Validate origami-inspired mechanisms on physical hardware in narrow-space scenarios
 
 ## Research Summary
 
-[Read the research summary](./research-summary.pdf)
+- [Read the research summary](research-summary.pdf)
 
-## Research Interests
+## Keywords
 
-- Embodied Intelligence
-- Morphological Intelligence and Morphological Computation
-- Origami Robotics
-- Robot Learning
-- Soft Robotics
-- Geometry-driven robotic design
+Morphological Computation · Embodied Intelligence · Origami Robotics · Rigid Folding · Geometry-Driven Design
