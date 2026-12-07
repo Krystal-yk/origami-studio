@@ -74,7 +74,7 @@ Origami-inspired structures offer a compact testbed for studying how morphology 
 
 ## Research Summary
 
-- [Read the research summary](research-summary.pdf)
+- [Read the research summary](Origami_Studio_Research_Summary.pdf)
 
 ## Keywords
 
