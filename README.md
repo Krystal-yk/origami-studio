@@ -39,7 +39,7 @@ The current platform focuses on computational design and simulation. Physical ac
 
 ### Demonstration of Resch Structures with Varying Numbers of Units
 
-[Watch the demonstration](./Demonstration%20of%20Resch%20Structures%20with%20Varying%20Numbers%20of%20Units.mp4)
+[Watch the demonstration](https://github.com/user-attachments/assets/e65df2a9-00b6-4f74-8099-9b9a33f1038e)
 
 ### Interactive Design of an Alternative Origami Structure
 
