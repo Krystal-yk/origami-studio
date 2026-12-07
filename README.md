@@ -43,7 +43,7 @@ The current platform focuses on computational design and simulation. Physical ac
 
 ### Interactive Design of an Alternative Origami Structure
 
-[Watch the demonstration](./Interactive%20Design%20of%20an%20Alternative%20Origami%20Structure.mov)
+[Watch the demonstration](https://github.com/user-attachments/assets/1180c3c2-4637-4603-a1cf-d350bf6e700b)
 
 ## Research Motivation
 
