@@ -1,72 +1,90 @@
- # Origami Studio: Research Summary
+# Origami Studio
 
-Towards an Origami-to-Robot Design Pipeline
+### Exploring Geometric Morphology for Embodied Intelligence
+
+**A lightweight origami-to-robot design pipeline**
 
 ## Live Demo
 
-(https://origamistudiooooo.netlify.app)
+[Open Origami Studio](https://origamistudiooooo.netlify.app)
 
-## Gallery
+## Project Overview
 
-### Origami Studio Interface
+Origami Studio is a web-based research prototype for crease-pattern design and rigid-folding simulation.
 
-![UI](ui.png)
+This project explores a central question in embodied intelligence:
 
-### Closed-loop Folding Challenge
+> **How can a robot's geometry and physical structure contribute to its behavior, and can geometric constraints reduce the burden on control?**
 
-![Loop Closure](loop-closure.jpg)
+Origami structures are defined by their crease patterns and folding geometry. This makes them a useful platform for studying how morphology can shape motion. I am interested in whether geometric constraints can encode useful movement, help a robot adapt to confined environments, and reduce the amount of active control required.
 
-## Research Summary
+The current platform focuses on computational design and simulation. Physical actuation and robotic deployment are future research directions.
 
-[Research Summary PDF](research-summary.pdf)
+## Resch Structures with Different Unit Counts
 
-## Motivation
+The images below show Resch structures with 2, 6, 8, 12, and 20 units.
 
-Rigid origami structures are fundamentally defined by crease patterns rather than traditional mechanical assemblies.
+<table>
+  <tr>
+    <td align="center"><strong>2 units</strong><br><img src="./2-unit-resch.png" width="240" alt="Resch structure with 2 units"></td>
+    <td align="center"><strong>6 units</strong><br><img src="./6-unit-resch.png" width="240" alt="Resch structure with 6 units"></td>
+    <td align="center"><strong>8 units</strong><br><img src="./8-unit-resch.png" width="240" alt="Resch structure with 8 units"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>12 units</strong><br><img src="./12-unit-resch.png" width="240" alt="Resch structure with 12 units"></td>
+    <td align="center"><strong>20 units</strong><br><img src="./20-unit-resch.png" width="240" alt="Resch structure with 20 units"></td>
+    <td></td>
+  </tr>
+</table>
 
-While CAD tools such as SolidWorks provide powerful geometric modeling capabilities, they are not specifically designed for crease-pattern-based design workflows.
+## Video Demonstrations
 
-Origami Studio was developed to explore a lightweight workflow that directly connects 2D crease-pattern design, rigid-folding simulation, and robotic deployment.
+### Demonstration of Resch Structures with Varying Numbers of Units
 
-In the long term, the project aims to make origami-inspired robotic design accessible on lightweight devices such as tablets and mobile platforms, enabling rapid design exploration beyond traditional desktop CAD environments.
+<!-- Insert the GitHub-generated video embed here. -->
 
-## Project Goal
+### Interactive Design of an Alternative Origami Structure
 
-The goal of Origami Studio is to establish a unified design pipeline that connects crease-pattern design, rigid-folding simulation, and robotic deployment for origami-inspired robotic systems.
+<!-- Insert the GitHub-generated video embed here. -->
 
-The project also explores accessible and lightweight design tools that lower the barrier to origami-based robotic prototyping.
+## Research Motivation
 
-## Overview
+A robot's body is more than a structure that carries its actuators. Its geometry and mechanical constraints can shape what movements are possible and how much computation is needed to produce them.
 
-Origami Studio is a web-based platform for crease-pattern design, rigid-folding simulation, and origami-inspired robotic design.
+Origami-inspired structures provide a way to explore this relationship between morphology, motion, and control. The long-term goal is to investigate how geometry can support robotic systems designed for tasks such as movement through confined spaces.
 
-The project explores how geometric morphology can serve as a computational resource for robotic design and embodied intelligence.
+## Research Questions
 
-Current capabilities include facet decomposition, rigid-folding simulation, collision detection, and tablet-optimized interaction.
+- **Morphology and control:** Can geometric constraints encode useful motion or reduce control complexity?
+- **Closed-loop rigid folding:** How can multi-unit structures satisfy closure constraints while preserving panel rigidity?
+- **Design for robotic behavior:** How do changes in unit count and geometry affect motion, clearance, and potential task performance?
+- **Origami-to-robot deployment:** How can simulated folding trajectories be translated into actuator parameters for physical testing?
 
-The long-term goal is to establish an integrated pipeline connecting origami design, geometric simulation, and robotic deployment.
+## Current Capabilities
 
-## Research Challenges
-
-- **Closed-loop Rigid Folding**
-How can complex closed-loop origami structures be reconstructed while satisfying geometric closure constraints?Current tree-based folding approaches struggle to satisfy multiple closure constraints simultaneously under large folding angles.
-- **Topology-aware Facet Detection**
-How can arbitrary crease patterns be automatically decomposed into valid rigid-folding facets?Non-manifold structures and numerical inaccuracies often lead to ambiguous facet decomposition.
-- **Origami-to-Robot Pipeline**
-How can folding trajectories be converted into deployable robotic actuation parameters?The mapping between geometric folding behavior and physical actuation parameters remains largely unexplored.
+- 2D crease-pattern design
+- Facet decomposition
+- Rigid-folding simulation
+- Collision detection
+- Exploration of Resch structures with multiple unit counts
+- Tablet-oriented interaction
 
 ## Future Directions
 
-- **Advanced Kinematic Solvers**: Implement robust non-linear constraint solvers (e.g., Jacobian pseudo-inverse) to perfectly resolve multi-degree-of-freedom closed-loop structures.
-- **Topology Auto-repair**: Enhance the facet detection algorithm's tolerance for non-manifold structures and coordinate inaccuracies.
-- **Performance Optimization**: Offload heavy kinematic calculations and collision detection for complex patterns to Web Workers or WebAssembly.
-- **Robotic Deployment Export**: Export folding trajectories, joint angles, and actuator parameters for real-world robotic control and fabrication.
+- Improve closed-loop solving for larger and more complex folding structures.
+- Compare geometries using task-relevant measures such as motion range and clearance.
+- Connect folding trajectories to actuator parameters.
+- Evaluate origami-inspired structures in physical robotic prototypes.
+
+## Research Summary
+
+[Read the research summary](./research-summary.pdf)
 
 ## Research Interests
 
-- Origami Robotics
-- Morphological Intelligence
 - Embodied Intelligence
-- Humanoid Robotics
-- Human-Robot Interaction
-
+- Morphological Intelligence and Morphological Computation
+- Origami Robotics
+- Robot Learning
+- Soft Robotics
+- Geometry-driven robotic design
